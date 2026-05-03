@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   body{
+      height: 700px;
+      background-color: black;
+      flex-wrap: wrap;
+     
+   }
+   .he{
+      font-size: 80px;
+      color: red;
+      background-color: white;
+      text-align: center;
+      margin-top: 80px;
+      height: 100px;
+      width: 500px;
+      margin-left: 500px;
+      padding-top: 30px;
+      border: 2px blue;
+      border-radius: 50px;
+      
+     
+      
+      }
+</style>
+<body>
+    <div class="he" id="time"></div>
+</body>
+<script>
+   function showTime(){
+      let date= new Date()
+      let hours=date.getHours()
+      let minutes=date.getMinutes()
+      let second=date.getSeconds()
+     
+      
+
+
+      hours=hours < 10 ? "0" +hours:hours
+      minutes= minutes < 10 ? "0" +minutes:minutes
+      second=second < 10 ? "0" +second:second
+
+      let time=hours+":"+minutes+":"+second
+
+
+      document.getElementById("time").innerHTML=time
+   }
+setInterval(showTime,1000)
+   
+</script>
+</html>
